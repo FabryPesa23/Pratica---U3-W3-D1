@@ -128,4 +128,9 @@ const miaAuto: Auto = {
 // Si è possibile separandoli con una virgola all'interno delle parentesi angolari < >.
 
 // 20) Crea un'interfaccia generica per una risposta API.
-
+interface ApiResponse<T> {
+  status: "success" | "error";
+  data: T;
+  message?: string; 
+  statusCode: number;
+}

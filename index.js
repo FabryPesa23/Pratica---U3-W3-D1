@@ -64,8 +64,3 @@ var miaAuto = {
     numeroPorte: 5,
     alimentazione: "Diesel"
 };
-// 18) Cosa sono i Generics in TypeScript?
-// I generics sono uno strumento che permetti di creare componenti(funzioni, interfacce o classi) riutilizzabili, che funzionano con diversi tipi di dati senza perdere la sicurezza del controllo dei tipi. Invece di fissare un tipo specifico, si usa una variabile di tipo indicata solitamente con <T> che viene definita nel momento in cui si usa effettivamente quella funzione o classe.
-// 19) È possibile avere più tipi generici in un'interfaccia?
-// Si è possibile separandoli con una virgola all'interno delle parentesi angolari < >.
-// 20) Crea un'interfaccia generica per una risposta API.
