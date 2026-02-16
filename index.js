@@ -1,0 +1,71 @@
+// 1) Quali sono i tipi primitivi principali in TypeScript?
+// I principali tipi primitivi in TS sono string, number, boolean, undefined, null ed any.
+// 2) Crea tre variabili tipizzate: una stringa con il tuo nome, un numero con la tua età, e un booleano che indica se stai studiando TypeScript.
+var myName = "Fabrizio";
+var myAge = 34;
+var ifStudyTs = true;
+// 3) Tipizza il parametro della seguente funzione:
+// const greet = (name) => {  return "Ciao " + name }
+var greet = function (name) {
+    return "Ciao " + name;
+};
+// 4) Specifica il tipo di ritorno della seguente funzione:
+// const sum = (a: number, b: number) => {  return a + b }
+var sum = function (a, b) {
+    return a + b;
+};
+// 5) Crea una funzione che accetti un prezzo e restituisca il prezzo con IVA (22%). Usa i tipi appropriati.
+var calcolaPrezzo = function (prezzo) {
+    var iva = 0.22;
+    return prezzo * (1 + iva);
+};
+var totale = calcolaPrezzo(100);
+console.log("Il prezzo ivato è: " + totale);
+// 6) Crea una funzione che concateni due stringhe e restituisca la lunghezza totale.
+var lunghezzaTot = function (stringa1, stringa2) {
+    var concatena = stringa1 + stringa2;
+    return concatena.length;
+};
+var risultato = lunghezzaTot("Ciao", "Fabry");
+console.log(risultato);
+// 7) Cos'è un Type Union e come si scrive?
+// è un strumento di TS che permette di dire al compilatore che una variabile o un parametro può accettare più di un tipo specifico
+var codId;
+codId = "123";
+codId = 123;
+// 8) Crea una variabile che possa contenere un numero, null o undefined.
+var punteggio;
+punteggio = 23;
+punteggio = null;
+punteggio = undefined;
+// 10) Tipizza il seguente array di numeri nei due modi possibili:
+// const numbers = [1, 2, 3]
+var numbers = [1, 2, 3];
+// const numbers: Array<number> = [1, 2, 3];
+// 11) Crea una tupla per definire un array di 5 elementi, i primi 3 devono essere stringhe e gli ultimi due numeri.
+var mioArray = ["Uno", "Due", "Tre", 4, 5];
+var utenteCompleto = {
+    email: "mario.rossi@esempio.it",
+    telefono: "3331234567"
+};
+var utenteEssenziale = {
+    email: "luca.bianchi@esempio.it"
+};
+var classe = [
+    { nome: "Fabry", voto: 28 },
+    { nome: "Sara", voto: 30 },
+    { nome: "Luca", voto: 24 }
+];
+// 17) Crea un oggetto che implementi l'interfaccia Auto.
+var miaAuto = {
+    marca: "Jeep",
+    anno: 2018,
+    modello: "Renegade",
+    numeroPorte: 5,
+    alimentazione: "Diesel"
+};
+// 18) Cosa sono i Generics in TypeScript?
+// I generics sono uno strumento che permetti di creare componenti(funzioni, interfacce o classi) riutilizzabili, che funzionano con diversi tipi di dati senza perdere la sicurezza del controllo dei tipi. Invece di fissare un tipo specifico, si usa una variabile di tipo indicata solitamente con <T> che viene definita nel momento in cui si usa effettivamente quella funzione o classe.
+// 19) È possibile avere più tipi generici in un'interfaccia?
+// Si è possibile separandoli con una virgola all'interno delle parentesi angolari < >.
+// 20) Crea un'interfaccia generica per una risposta API.
